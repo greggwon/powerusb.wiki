@@ -1,0 +1,3 @@
+Welcome to the Powerusb wiki!
+
+This project is just an attempt to provide a working Linux API and command line tool for the PowerUSB devices.  They provide a capable Windows GUI interface, but have a non-working 3rd party code set that was just not functional for me.  So this repository represents the use of that code as a base, but a near rewrite of the details underneath to create what you find here.
